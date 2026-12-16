@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bbkwi8g1lv4g5"]
 
 [ext_resource type="Texture2D" uid="uid://b4ij06jb2s1il" path="res://assets/spritesheet.png" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://bkiw27bj8lqls" path="res://scenes/ground.tscn" id="2_yqjtg"]
 
 [node name="Game" type="Node2D" unique_id=1983858767]
 
@@ -10,3 +11,6 @@ region_enabled = true
 region_rect = Rect2(0, 0, 144, 256)
 
 [node name="Camera" type="Camera2D" parent="." unique_id=736140453]
+
+[node name="Ground" parent="." unique_id=1859532085 instance=ExtResource("2_yqjtg")]
+position = Vector2(0, 100)

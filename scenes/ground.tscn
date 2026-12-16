@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bkiw27bj8lqls"]
+
+[ext_resource type="Script" uid="uid://ddtthwu8x2m0h" path="res://scripts/ground.gd" id="1_mi8v4"]
+[ext_resource type="Texture2D" uid="uid://b4ij06jb2s1il" path="res://assets/spritesheet.png" id="1_pybca"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sqlhb"]
+size = Vector2(168, 55)
+
+[node name="Ground" type="Area2D" unique_id=1859532085]
+script = ExtResource("1_mi8v4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1355888479]
+texture = ExtResource("1_pybca")
+region_enabled = true
+region_rect = Rect2(292, 0, 168, 56)
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1384487734]
+position = Vector2(168, 0)
+texture = ExtResource("1_pybca")
+region_enabled = true
+region_rect = Rect2(292, 0, 168, 56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=340967714]
+shape = SubResource("RectangleShape2D_sqlhb")
