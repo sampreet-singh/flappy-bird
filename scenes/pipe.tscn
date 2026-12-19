@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dlj7j2vkfwcu4"]
+
+[ext_resource type="Texture2D" uid="uid://b4ij06jb2s1il" path="res://assets/spritesheet.png" id="1_8x3ej"]
+[ext_resource type="Script" uid="uid://i85ce4f2p11c" path="res://scripts/pipe.gd" id="1_arpqm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sqlhb"]
+size = Vector2(26, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_si8cr"]
+size = Vector2(24, 148)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0pkrb"]
+size = Vector2(26, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b384g"]
+size = Vector2(24, 148)
+
+[node name="Pipe" type="Area2D" unique_id=285661907]
+z_index = 1
+script = ExtResource("1_arpqm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=97443405]
+texture = ExtResource("1_8x3ej")
+offset = Vector2(0, -116)
+region_enabled = true
+region_rect = Rect2(56, 322, 26, 160)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=358548976]
+position = Vector2(0, -41.5)
+shape = SubResource("RectangleShape2D_sqlhb")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=488364920]
+position = Vector2(0, -121)
+shape = SubResource("RectangleShape2D_si8cr")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1456820215]
+texture = ExtResource("1_8x3ej")
+offset = Vector2(0, 116)
+region_enabled = true
+region_rect = Rect2(84, 323, 26, 160)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1704593710]
+position = Vector2(0, 42)
+shape = SubResource("RectangleShape2D_0pkrb")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=1806393550]
+position = Vector2(0, 122)
+shape = SubResource("RectangleShape2D_b384g")

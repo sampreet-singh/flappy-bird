@@ -7,6 +7,7 @@
 size = Vector2(168, 55)
 
 [node name="Ground" type="Area2D" unique_id=1859532085]
+z_index = 2
 script = ExtResource("1_mi8v4")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1355888479]
